@@ -14,7 +14,7 @@ Langsung gaskeun bikin server kamu sekarang sebelum kehabisan slot! Prosesnya ot
 
 👇👇👇  
 **[Ambil Free Trial Disini](https://wa.me/6285129936109?text=freetrial)**  
-Atau beli jika kehabisan free trial: **[Beli Panel Plan](https://wa.me/6285129936109?text=plan)**
+Atau beli jika kehabisan free trial: **[Beli Panel](https://wa.me/6285129936109?text=plan)**
 
 ---
 
