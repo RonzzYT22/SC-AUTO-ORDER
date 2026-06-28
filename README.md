@@ -6,6 +6,18 @@ Script WhatsApp Bot Multi-Device sederhana yang dikhususkan untuk keperluan Auto
 
 ---
 
+🔥 **SLOT TERBATAS! FREE TRIAL PANEL BOT!** 🔥
+
+Mau rasain sensasi nge-host server pake Panel Pterodactyl secara *GRATIS*? Pas banget, kami lagi buka open trial buat kamu yang mau tes kestabilan dan kecepatan panel kami.
+
+Langsung gaskeun bikin server kamu sekarang sebelum kehabisan slot! Prosesnya otomatis lewat bot, tinggal klik link di bawah:
+
+👇👇👇  
+**[Ambil Free Trial Disini](https://wa.me/6285129936109?text=freetrial)**  
+Atau beli jika kehabisan free trial: **[Beli Panel Plan](https://wa.me/6285129936109?text=plan)**
+
+---
+
 ## 📋 Persyaratan (Prerequisites)
 
 Sebelum menginstal dan menjalankan script ini, pastikan Anda telah menginstal:
