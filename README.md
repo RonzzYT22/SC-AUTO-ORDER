@@ -1,4 +1,4 @@
-# BOT-AUTO-ORDER (VelzzyBotz)
+# Bot WhatsApp Auto Order (Free)
 
 Script WhatsApp Bot Multi-Device sederhana yang dikhususkan untuk keperluan Auto Order / Store Bot. Script ini dibuat menggunakan library `@whiskeysockets/baileys`.
 
